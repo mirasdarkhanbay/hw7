@@ -56,7 +56,7 @@ filterBtns.forEach((btn) => {
     // asks for none left active. Demonstrate it while DevTools is open
     // during testing, then comment out the line below before your final
     // submission and mention in your notes where/why you used it.
-    debugger;
+    //debugger;
 
     const category = e.target.dataset.category;
     console.log('Filtering by:', category); // debug checkpoint

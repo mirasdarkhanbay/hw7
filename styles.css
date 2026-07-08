@@ -1,4 +1,7 @@
 /* === BASE === */
+html {
+  scroll-padding-top: 90px;
+}
 body {
   font-family: 'Segoe UI', Arial, sans-serif;
   line-height: 1.6;
@@ -142,9 +145,9 @@ footer {
   font-size: 0.9rem;
 }
 
-/* 
-   7l ADDITIONS — theme toggle, char counter, filter
-  */
+/*
+   L7 ADDITIONS — theme toggle, char counter, filter
+   */
 
 /* --- Live character counter (message field) --- */
 #char-counter {
